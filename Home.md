@@ -4,7 +4,7 @@
 The web client will be written using [Angular](https://angular.io/) to help create responsive and interactive web application. [Open SeaDragon](https://openseadragon.github.io/) will be used to create the image viewer component
 
 ## Web Server ##
-The webserver will be used to serve up meta data for the images. This is built on [Node.js](https://nodejs.org/en/) and [Express](https://expressjs.com/) - metadata with be stored in [PostgreSQL](https://www.postgresql.org/) and accessed using [sequelize](http://docs.sequelizejs.com/)
+The webserver will be used to serve up meta data for the images. This is built on [Node.js](https://nodejs.org/en/) and [Express](https://expressjs.com/) - metadata with be stored in [PostgreSQL](https://www.postgresql.org/) and accessed using [sequelize](http://docs.sequelizejs.com/). If we need to scale/shard the DB we can consider [citus](https://www.citusdata.com/product/community)
 
 ## Image Server ##
 Images will be served up using [Cantaloupe](https://medusa-project.github.io/cantaloupe). Images will be served using iiif V2.0
